@@ -123,3 +123,4 @@ Open the layout, go to **Share** then **Export Layout**, choose PDF, and set res
 ArcGIS Pro, ArcGIS Online, and Esri are trademarks or registered trademarks of Esri in the United States and other countries. This page is an independent reference for Windows users and is not affiliated with or endorsed by Esri. Feature names and menu paths reflect recent releases.
 
 <!-- m:46b2c8df40 -->
+
